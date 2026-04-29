@@ -1,0 +1,134 @@
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">TimeBlocks</string>
+    
+    <!-- 通用文字 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="add">添加</string>
+    <string name="today">今天</string>
+    <string name="tomorrow">明天</string>
+    <string name="yesterday">昨天</string>
+    
+    <!-- 日期格式 -->
+    <string name="date_format_full">yyyy年MM月dd日 EEEE</string>
+    <string name="date_format_short">MM-dd</string>
+    <string name="time_format">HH:mm</string>
+    
+    <!-- 主界面 -->
+    <string name="btn_add_event">添加</string>
+    <string name="btn_templates">模板</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_previous_day">前一天</string>
+    <string name="btn_next_day">下一天</string>
+    
+    <!-- 事件操作 -->
+    <string name="event_complete">完成</string>
+    <string name="event_skip">跳过</string>
+    <string name="event_postpone">推迟</string>
+    <string name="event_edit">编辑</string>
+    <string name="event_delete">删除</string>
+    
+    <!-- 事件状态 -->
+    <string name="event_status_normal">正常</string>
+    <string name="event_status_completed">已完成</string>
+    <string name="event_status_skipped">已跳过</string>
+    
+    <!-- 鼓励文字 -->
+    <string-array name="encouragement_texts">
+        <item>太棒了！🎉</item>
+        <item>又完成一项！💪</item>
+        <item>继续加油！⭐</item>
+        <item>你真棒！👏</item>
+        <item>完美！✨</item>
+        <item>干得好！🚀</item>
+        <item>保持下去！💯</item>
+        <item>真厉害！🌟</item>
+    </string-array>
+    
+    <!-- 事件创建/编辑 -->
+    <string name="event_title_hint">请输入事件名称</string>
+    <string name="event_notes_hint">备注信息（可选）</string>
+    <string name="event_start_time">开始时间</string>
+    <string name="event_duration">持续时长</string>
+    <string name="event_color">事件颜色</string>
+    <string name="event_reminder">提醒时间</string>
+    <string name="event_reminder_none">无提醒</string>
+    
+    <!-- 时长选项 -->
+    <string-array name="duration_options">
+        <item>15分钟</item>
+        <item>30分钟</item>
+        <item>45分钟</item>
+        <item>1小时</item>
+        <item>1.5小时</item>
+        <item>2小时</item>
+        <item>3小时</item>
+        <item>4小时</item>
+        <item>自定义</item>
+    </string-array>
+    
+    <!-- 提醒时间选项 -->
+    <string-array name="reminder_options">
+        <item>无提醒</item>
+        <item>准时提醒</item>
+        <item>提前5分钟</item>
+        <item>提前10分钟</item>
+        <item>提前15分钟</item>
+        <item>提前30分钟</item>
+        <item>提前1小时</item>
+        <item>提前1天</item>
+    </string-array>
+    
+    <!-- 推迟功能 -->
+    <string name="postpone_success">事件已推迟到 %s</string>
+    <string name="postpone_failed">当天无合适时间</string>
+    <string name="postpone_to_tomorrow">今日无合适时间，是否推迟到明天？</string>
+    <string name="postpone_confirm_tomorrow">推迟到明天</string>
+    
+    <!-- 模板功能 -->
+    <string name="template_name_hint">请输入模板名称</string>
+    <string name="template_monday">周一模板</string>
+    <string name="template_tuesday">周二模板</string>
+    <string name="template_wednesday">周三模板</string>
+    <string name="template_thursday">周四模板</string>
+    <string name="template_friday">周五模板</string>
+    <string name="template_saturday">周六模板</string>
+    <string name="template_sunday">周日模板</string>
+    <string name="template_apply_success">模板应用成功</string>
+    <string name="template_save_success">模板保存成功</string>
+    
+    <!-- 错误消息 -->
+    <string name="error_event_title_empty">请输入事件名称</string>
+    <string name="error_time_conflict">时间冲突，请选择其他时间段</string>
+    <string name="error_database">数据库错误，请重试</string>
+    <string name="error_permission_notification">请开启通知权限以接收提醒</string>
+    
+    <!-- 确认对话框 -->
+    <string name="confirm_delete_event">确定要删除此事件吗？</string>
+    <string name="confirm_skip_event">确定要跳过此事件吗？</string>
+    <string name="confirm_complete_event">确定标记为已完成吗？</string>
+    
+    <!-- 通知 -->
+    <string name="notification_channel_name">事件提醒</string>
+    <string name="notification_channel_description">TimeBlocks事件提醒通知</string>
+    <string name="notification_title">📅 TimeBlocks</string>
+    <string name="notification_content">🍽️ %s\n时间: %s\n备注: %s</string>
+    <string name="notification_action_complete">完成</string>
+    <string name="notification_action_postpone">推迟</string>
+    <string name="notification_action_edit">编辑</string>
+    
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_notification">通知设置</string>
+    <string name="settings_theme">主题设置</string>
+    <string name="settings_data">数据管理</string>
+    <string name="settings_about">关于</string>
+    
+    <!-- 关于信息 -->
+    <string name="about_version">版本 1.0</string>
+    <string name="about_description">TimeBlocks - 智能日程管理应用\n\n基于15分钟精度的时间管理工具，支持拖拽操作、智能推迟和模板复制功能。</string>
+</resources>

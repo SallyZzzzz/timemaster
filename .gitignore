@@ -1,0 +1,29 @@
+# 忽略依赖
+/node_modules
+/.pnp
+.pnp.js
+
+# 测试覆盖率
+/coverage
+
+# 生产构建
+/build
+
+# Android 编译缓存（保留 APK 输出）
+android/.gradle
+android/app/.cxx
+android/app/build/intermediates
+android/app/build/generated
+android/app/build/tmp
+android/build
+
+# 其他
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

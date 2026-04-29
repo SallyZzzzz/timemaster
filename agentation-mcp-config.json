@@ -1,0 +1,9 @@
+{
+  "type": "stdio",
+  "name": "agentation",
+  "disabled": false,
+  "autoApprove": true,
+  "timeout": 60,
+  "command": "npx",
+  "args": ["-y", "agentation-mcp", "server"]
+}

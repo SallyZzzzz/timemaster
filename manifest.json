@@ -1,0 +1,19 @@
+{
+  "name": "Chinese to English Translator",
+  "id": "chinese-to-english-translator",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "permissions": [
+    "currentuser"
+  ],
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://api.mymemory.translated.net",
+      "https://libretranslate.de"
+    ]
+  }
+}

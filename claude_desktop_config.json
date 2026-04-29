@@ -1,0 +1,21 @@
+{
+  "globalShortcut": "",
+  "menuOptions": {
+    "showInDock": true,
+    "showInMenuBar": false
+  },
+  "mcpServers": {
+    "agentation": {
+      "type": "stdio",
+      "name": "agentation", 
+      "disabled": false,
+      "autoApprove": true,
+      "timeout": 60,
+      "command": "npx",
+      "args": ["-y", "agentation-mcp", "server"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
